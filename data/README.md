@@ -1,20 +1,11 @@
-# Carbon fiber data
+# Data
 
-Place the eight original workbooks in this directory (unchanged):
+The data used in this project are obtained from:
 
-```
-Carbon 20 mm Results.xlsx
-Carbon 30 mm Results.xlsx
-Carbon 40 mm Results.xlsx
-Carbon 45 mm Results.xlsx
-Carbon 50 mm Results.xlsx
-Carbon 60 mm Results.xlsx
-Carbon 65 mm Results.xlsx
-Carbon 80 mm Results.xlsx
-```
+Kumar, R., Mikkelsen, L. P., Lilholt, H., & Madsen, B. (2020). *Single fiber tensile test – Glass and Carbon fibers*. Zenodo.
 
-The loader uses the fifth Excel row as the header (`header=4`), selects
-specimens matching `T\d+_S\d+`, and converts `Max stress [MPa]` to GPa.
-The original Excel files were not among the supplied code attachments, so
-no raw measurements are bundled here. Do not substitute simulated data
-for the report experiments.
+- Dataset: https://doi.org/10.5281/zenodo.4033353
+- Associated publication: https://doi.org/10.1016/j.dib.2024.110717
+- License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Only the eight carbon fiber Results.xlsx files used in the report are included in this repository. These files are redistributed without modification under their original license.
