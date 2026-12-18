@@ -1,20 +1,25 @@
-# Carbon fiber data
+# Carbon Fiber Data
 
-Place the eight original workbooks in this directory (unchanged):
+The carbon fiber tensile strength data used in this project are obtained from:
 
-```
-Carbon 20 mm Results.xlsx
-Carbon 30 mm Results.xlsx
-Carbon 40 mm Results.xlsx
-Carbon 45 mm Results.xlsx
-Carbon 50 mm Results.xlsx
-Carbon 60 mm Results.xlsx
-Carbon 65 mm Results.xlsx
-Carbon 80 mm Results.xlsx
-```
+Kumar, R., Mikkelsen, L. P., Lilholt, H., & Madsen, B. (2020). *Single fiber tensile test - Glass and Carbon fibers* [Data set]. Zenodo.
 
-The loader uses the fifth Excel row as the header (`header=4`), selects
-specimens matching `T\d+_S\d+`, and converts `Max stress [MPa]` to GPa.
-The original Excel files were not among the supplied code attachments, so
-no raw measurements are bundled here. Do not substitute simulated data
-for the report experiments.
+https://doi.org/10.5281/zenodo.4033353
+
+## Included Files
+
+This directory contains the eight Excel result files corresponding to carbon fiber gauge lengths of 20, 30, 40, 45, 50, 60, 65, and 80 mm.
+
+Only the files required for the numerical experiments in the report are included. The original files have not been modified.
+
+## Related Publications
+
+- https://doi.org/10.1088/1757-899X/942/1/012033
+- https://doi.org/10.3390/ma14143939
+- https://doi.org/10.1016/j.dib.2024.110717
+
+## License
+
+The data are redistributed under their original [Creative Commons Attribution 4.0 International (CC BY 4.0) license](https://creativecommons.org/licenses/by/4.0/).
+
+All credit for the original data belongs to the original authors.
